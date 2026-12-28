@@ -1,9 +1,17 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+    <head>
     <title>Sujay's Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
+   
     </head>
     <body class="text-left bg-gray-950 text-blue-500 text-2xl">
+        <nav class="bg-gray-900 p-4 flex justify-center gap-4">
+           <a href="#home">Home</a>
+              <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+        </nav>
+        <section id="home">
         <h1 class="text-red-500 text-5xl font-bold p-10">Hi ths is Sujay</h1>
         <img src="IMG-20260907-WA0008(1).jpg"  alt="me" class="w-64 rounded-lg shadow-lg mg-auto" />
         <p> This is my life till now and i want u guys to see it.
@@ -30,10 +38,13 @@ Lastly i want to thank Hack Club for starting Phantom,
 I learned Html with this guide not the whole thing but the basics.
 I am looking forward to copmlet phantom with this project and getting Minecraft and I will do my trnsmitter project in Fabricate since i need funding for that.
 (to reviewer:- thanks for reviewing my project and baring my very basic website) </p>
+
  <h4 class="text-orange-500 text-4xl py-4 underline">My Skills</h4>
         <p> I have many frugal engineering skills like I learned from my experiences from years of tinkering.<br>
         I know how to solder nicely and I am really good at cardboard crafts.<br>
            Now i am learning codeing so lets see where this goes</p>
+           </section>
+           <section id="projects">
            <h5 class="text-pink-500 text-4xl py-4 underline">My Projects</h5>
 
            <div class="grid grid-cols-2 gap-4 items-start">
@@ -73,6 +84,8 @@ I am looking forward to copmlet phantom with this project and getting Minecraft 
                 </div>
                
                 </div>
+                </section>
+                <section id="contact">
                 <h2 class="text-green-500 text-4xl py-4 underline">Contact Me</h2>
                 <div class="bg-gray-800 p-4 rounded-xl m-4">
                 <p>Want to get in touch? Feel free to reach out!</p>
@@ -84,8 +97,22 @@ I am looking forward to copmlet phantom with this project and getting Minecraft 
             class = "text-blue-500 hover:text-blue-700">@Sujay Nihanth
         </a>
     </p>
+    <p>Email:
+        <a
+        href="mailto:nihanth3547@gmail.com"
+        class="text-blue-500 hover:text-blue-700"
+        >@Email
+    </a>
+    </p>
     </div>
+    </section>
     <h2 class="text-red-500 text-4xl py-4 underline text-center">Thank You!</h2>
-           </div> 
+           </div>
+           <script>
+    function showsection(section) {
+                let section = document.querySelector(`#${section}`);
+                 section.scrollIntoView({ behavior: "smooth", block: "center" });
+            }
+           </script> 
     </body>
 </html>
