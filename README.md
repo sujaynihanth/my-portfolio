@@ -3,13 +3,9 @@
 <div align="center">
     <i style="color: #000000aa; margin-bottom: 24px">My-Portfolio</i>
     <p>
-        
-        <a href="https://github.com/sujaynihanth/my-portfolio/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-LICENSE-green?style=flat-square" alt="License"></a>
-       
-    </p>
-    <p style="margin-top: -12px">
-          <a href="https://my-portfolio-srye.netlify.app/">Live Demo</a> · <a href="https://github.com/sujaynihanth/my-portfolio/issues">Report Bug</a>n    </p>
+    
 </div>
+<img src="screenshot-1.png"
 
 ## About 
 >My-portfolio this is a websie about my life till now.
@@ -33,5 +29,5 @@ See the live version of the website to see to experience the interface and all.
 <div>
  
 ## License 
-This Softare is free to use,u can copyor modify it for yourself.merge,u can publish,distribute and can sell the copies under the guidlines of MIT License.A copy of this License is given in LICENSE.txt file.
+This Softare is free to use,you can copy or modify it for yourself.merge,you can publish,distribute and can sell the copies under the guidelines of MIT License.A copy of this License is given in LICENSE.txt file.
  
