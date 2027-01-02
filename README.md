@@ -12,9 +12,9 @@
 </div>
 
 ## About 
->My-portfolio this is a websie about my life till now.
+>My-portfolio this is a websie about my life till now.I add some of my old projects too. I hope you like them.
  
-I started working on this website to learn coding and submit this to phantom and get prizes.
+I started working on this website to learn coding and submit this to phantom and get prizes. 
 i worked almost 9hrs on this on the way i learnt many new thin and made many mistakes since its my first time coding but rectified them and solved them with the help of some of my new friends which i met through phantom .
 
 ## Demo 
@@ -33,5 +33,5 @@ See the live version of the website to see to experience the interface and all.
 <div>
  
 ## License 
-This Softare is free to use,u can copyor modify it for yourself.merge,u can publish,distribute and can sell the copies under the guidlines of MIT License.A copy of this License is given in LICENSE.txt file.
+This Softare is free to use,you can copy or modify it for yourself,merge,you can publish,distribute and can sell the copies under the guidelines of MIT License.A copy of this License is given in LICENSE.txt file.
  
